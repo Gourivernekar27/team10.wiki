@@ -9,4 +9,5 @@
 7.|pipes|4|40|
 8.|wood for stand|1 stick|50|
 9.|adapter|1|100|
+|  |      |total |1973|
 
